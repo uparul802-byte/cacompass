@@ -3,54 +3,54 @@
     "id": "1",
     "date": "2026-08-08",
     "category": "National",
-    "title": "Important National Development",
-    "summary": "A clean format for important national current affairs.",
-    "body": "Replace this placeholder with your verified current-affairs article.",
-    "relevance": "Add UPSC and UPPSC relevance here."
+    "title": "National Handloom Day 2026",
+    "summary": "National Handloom Day highlights India's handloom heritage and the contribution of weavers.",
+    "body": "National Handloom Day is observed on 7 August to commemorate the launch of the Swadeshi Movement in 1905. For UPSC, focus on India's handloom sector, traditional crafts, GI tags, employment and government support for weavers.",
+    "relevance": "GS-I: Art & Culture; GS-III: Inclusive growth, employment and traditional industries."
   },
   {
     "id": "2",
     "date": "2026-08-08",
     "category": "Polity",
-    "title": "Polity & Governance Update",
-    "summary": "Important constitutional and governance developments.",
-    "body": "Add verified news, background and constitutional provisions here.",
-    "relevance": "Explain the examination relevance here."
+    "title": "Public Examinations (Prevention of Unfair Means) Amendment Bill, 2026",
+    "summary": "The Bill strengthens the legal framework against unfair means in public examinations.",
+    "body": "The Public Examinations (Prevention of Unfair Means) Amendment Bill, 2026 was introduced in Lok Sabha on 27 July and passed by both Houses by 30 July 2026. It increases penalties, extends service-provider debarment from four to eight years, provides for Special Task Forces, time-bound investigation and Special Fast Track Courts.",
+    "relevance": "GS-II: Governance, transparency, accountability and reforms in public examination systems."
   },
   {
     "id": "3",
     "date": "2026-08-08",
     "category": "Economy",
-    "title": "Economy Update",
-    "summary": "Important economic policies, reports and indicators.",
-    "body": "Add verified economic developments here.",
-    "relevance": "Add important terms, institutions and exam relevance."
+    "title": "National Gopal Ratna Awards 2026",
+    "summary": "Nominations have been invited for the National Gopal Ratna Awards 2026 for excellence in livestock and dairy development.",
+    "body": "The National Gopal Ratna Awards are among India's highest honours in the livestock and dairy sector. They were established under the Rashtriya Gokul Mission in 2021. Awards recognise dairy farmers, dairy cooperatives, Milk Producer Companies, Dairy Farmer Producer Organisations and Artificial Insemination Technicians.",
+    "relevance": "GS-III: Agriculture, animal husbandry, dairy sector and rural economy."
   },
   {
     "id": "4",
     "date": "2026-08-08",
     "category": "Environment",
-    "title": "Environment & Climate Update",
-    "summary": "Important biodiversity, climate and conservation developments.",
-    "body": "Add verified environment news here.",
-    "relevance": "Add location, species, convention and conceptual points."
+    "title": "Slender-billed Vulture Conservation",
+    "summary": "Five captive-bred slender-billed vultures were released into the wild in Assam.",
+    "body": "The slender-billed vulture, scientifically known as Gyps tenuirostris, is an Old World vulture found in the Indian subcontinent. Its population declined significantly due to exposure to diclofenac and other NSAIDs through livestock carcasses. It is classified as Critically Endangered on the IUCN Red List and is protected under Schedule I of the Wildlife Protection Act, 1972.",
+    "relevance": "GS-III: Biodiversity, wildlife conservation, endangered species and veterinary drugs."
   },
   {
     "id": "5",
     "date": "2026-08-08",
     "category": "Science & Technology",
-    "title": "Science & Technology Update",
-    "summary": "Important developments in science, space and technology.",
-    "body": "Add verified science and technology news here.",
-    "relevance": "Explain the technology and its India/exam relevance."
+    "title": "Everest Rocket Engine",
+    "summary": "Indian space-tech startup Astrobase Space Technologies unveiled the Everest rocket engine.",
+    "body": "Everest is an 800 kN Full-Flow Staged Combustion rocket engine developed by Bengaluru-based Astrobase Space Technologies. It uses liquid oxygen and liquid methane and is designed for reusable medium-lift launch vehicles. It represents an important development in India's private space sector.",
+    "relevance": "GS-III: Space technology, private space sector, propulsion systems and Atmanirbhar Bharat."
   },
   {
     "id": "6",
     "date": "2026-08-08",
     "category": "International",
-    "title": "International Relations Update",
-    "summary": "Important global developments relevant to India.",
-    "body": "Add verified international news here.",
-    "relevance": "Add India's strategic and diplomatic relevance."
+    "title": "ASEAN Day 2026",
+    "summary": "ASEAN Day is observed on 8 August, marking the establishment of ASEAN in 1967.",
+    "body": "ASEAN was established on 8 August 1967 through the Bangkok Declaration by Indonesia, Malaysia, the Philippines, Singapore and Thailand. In 2026, the Philippines holds the ASEAN chairmanship with the theme 'Navigating Our Future, Together'. India-ASEAN relations are important for trade, connectivity, security and the Indo-Pacific.",
+    "relevance": "GS-II: International Relations, ASEAN, Act East Policy and Indo-Pacific."
   }
 ]
