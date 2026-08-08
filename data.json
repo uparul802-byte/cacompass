@@ -1,0 +1,56 @@
+[
+  {
+    "id": "1",
+    "date": "2026-08-08",
+    "category": "National",
+    "title": "Important National Development",
+    "summary": "A clean format for important national current affairs.",
+    "body": "Replace this placeholder with your verified current-affairs article.",
+    "relevance": "Add UPSC and UPPSC relevance here."
+  },
+  {
+    "id": "2",
+    "date": "2026-08-08",
+    "category": "Polity",
+    "title": "Polity & Governance Update",
+    "summary": "Important constitutional and governance developments.",
+    "body": "Add verified news, background and constitutional provisions here.",
+    "relevance": "Explain the examination relevance here."
+  },
+  {
+    "id": "3",
+    "date": "2026-08-08",
+    "category": "Economy",
+    "title": "Economy Update",
+    "summary": "Important economic policies, reports and indicators.",
+    "body": "Add verified economic developments here.",
+    "relevance": "Add important terms, institutions and exam relevance."
+  },
+  {
+    "id": "4",
+    "date": "2026-08-08",
+    "category": "Environment",
+    "title": "Environment & Climate Update",
+    "summary": "Important biodiversity, climate and conservation developments.",
+    "body": "Add verified environment news here.",
+    "relevance": "Add location, species, convention and conceptual points."
+  },
+  {
+    "id": "5",
+    "date": "2026-08-08",
+    "category": "Science & Technology",
+    "title": "Science & Technology Update",
+    "summary": "Important developments in science, space and technology.",
+    "body": "Add verified science and technology news here.",
+    "relevance": "Explain the technology and its India/exam relevance."
+  },
+  {
+    "id": "6",
+    "date": "2026-08-08",
+    "category": "International",
+    "title": "International Relations Update",
+    "summary": "Important global developments relevant to India.",
+    "body": "Add verified international news here.",
+    "relevance": "Add India's strategic and diplomatic relevance."
+  }
+]
